@@ -1,50 +1,74 @@
-# Welcome to your Expo app 👋
+# Finance Tracker (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Мобильное приложение для учёта личных финансов, разработанное с использованием **React Native** и **Expo**.
 
-## Get started
+Приложение позволяет добавлять доходы и расходы, распределять их по категориям, просматривать текущий баланс и статистику, а также управлять базовыми настройками профиля.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📱 Функциональность
 
-2. Start the app
+- Экран авторизации (демонстрационный)
+- Добавление доходов и расходов
+- Выбор категории транзакции
+- Отображение списка транзакций с иконками
+- Dashboard с балансом и визуализацией расходов
+- Экран профиля и настроек
+- Локальное сохранение данных с помощью AsyncStorage
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🧩 Используемые технологии
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- AsyncStorage
+- React Hook Form
+- Zod
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🗂 Архитектура проекта
 
-When you're ready, run:
+Проект реализован с использованием модульной архитектуры, вдохновлённой **Feature-Sliced Design**:
+
+- **entities** — бизнес-логика и модели данных  
+- **shared** — переиспользуемые UI-компоненты  
+- **app** — экраны приложения и навигация  
+
+Такой подход упрощает поддержку и расширение проекта.
+
+---
+
+## 🚀 Запуск проекта
+
+1. Установить зависимости:
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Запустить приложение:
 
-## Learn more
+```bash
+npm exec expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+После запуска приложение можно открыть:
+- через **Expo Go** на мобильном устройстве
+- либо в браузере
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 💾 Хранение данных
 
-Join our community of developers creating universal apps.
+Все данные (транзакции и настройки пользователя) сохраняются локально с использованием **AsyncStorage**.  
+В рамках проекта серверная часть не используется.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## 👨‍🎓 Автор
+
+Студенческий учебный проект, разработанный в рамках курса по мобильной разработке.
